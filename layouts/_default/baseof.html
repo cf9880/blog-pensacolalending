@@ -1,23 +1,27 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-{{ $title := cond .IsHome (printf "%s | %s" site.Title site.Params.tagline) (printf "%s | %s" .Title site.Title) }}
+{{/* seo-2026-11-29 */}}{{ $full := printf "%s | %s" .Title site.Title }}{{ $title := cond .IsHome (printf "%s | %s" site.Title site.Params.tagline) (cond (gt (len $full) 65) .Title $full) }}
 {{ $desc := cond .IsHome site.Params.description (default site.Params.description (.Description | default .Summary | plainify)) }}
+{{ $n := len .RegularPages }}{{ if and (eq .Kind "term") (not .Description) }}{{ $desc = printf "%d %s article%s from %s. %s" $n .Title (cond (eq $n 1) "" "s") site.Title site.Params.description }}{{ else if and (eq .Kind "taxonomy") (not .Description) }}{{ $desc = printf "Browse every %s topic on %s. %s" (lower .Title) site.Title site.Params.description }}{{ else if and (eq .Kind "section") (not .Description) }}{{ $desc = printf "All articles from %s. %s" site.Title site.Params.description }}{{ end }}
+{{ $noindex := or (eq .Kind "taxonomy") (and (eq .Kind "term") (lt $n 2)) }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc | truncate 160 }}">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}"><link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <link rel="canonical" href="{{ .Permalink }}">
+<meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{{ end }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:title" content="{{ $title }}"><meta property="og:description" content="{{ $desc | truncate 200 }}">
 <meta property="og:url" content="{{ .Permalink }}"><meta property="og:site_name" content="{{ site.Title }}">
-{{ $og := partial "imgurl.html" (dict "page" . "abs" true) }}{{ with $og }}<meta property="og:image" content="{{ . }}"><meta property="og:image:alt" content="{{ default $.Title $.Params.image_alt }}"><meta name="twitter:image" content="{{ . }}">{{ end }}
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ $title }}"><meta name="twitter:description" content="{{ $desc | truncate 200 }}">
-{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
+{{ $og := partial "imgurl.html" (dict "page" . "abs" true) }}{{ if not $og }}{{ with site.Params.ogimage }}{{ $og = . | absURL }}{{ end }}{{ end }}{{ if not $og }}{{ $src := .RegularPages }}{{ if .IsHome }}{{ $src = where site.RegularPages "Section" "posts" }}{{ end }}{{ range first 1 $src.ByDate.Reverse }}{{ $og = partial "imgurl.html" (dict "page" . "abs" true) }}{{ end }}{{ end }}{{ if not $og }}{{ with site.Params.logo }}{{ $og = . | absURL }}{{ end }}{{ end }}{{ with $og }}<meta property="og:image" content="{{ . }}"><meta property="og:image:alt" content="{{ default $.Title $.Params.image_alt }}"><meta name="twitter:image" content="{{ . }}">{{ end }}
+<meta name="twitter:card" content="summary_large_image">{{ if .IsPage }}<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}"><meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">{{ end }}<meta name="twitter:title" content="{{ $title }}"><meta name="twitter:description" content="{{ $desc | truncate 200 }}">
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}{{ if not (.OutputFormats.Get "rss") }}<link rel="alternate" type="application/rss+xml" href="{{ "index.xml" | absURL }}" title="{{ site.Title }}">{{ end }}
 {{ $addr := dict "@type" "PostalAddress" "streetAddress" site.Params.street "addressLocality" site.Params.city "addressRegion" site.Params.region "postalCode" (default "" site.Params.zip) "addressCountry" "US" }}
 {{ $org := dict "@context" "https://schema.org" "@type" (slice "MortgageBroker" "LocalBusiness") "name" site.Params.brand "legalName" (default site.Params.brand site.Params.publisher) "url" site.Params.mainsite "email" site.Params.email "slogan" site.Params.tagline "areaServed" site.Params.area "identifier" (printf "NMLS %s" site.Params.nmls) "address" $addr }}
 {{ with site.Params.phone }}{{ $org = merge $org (dict "telephone" .) }}{{ end }}
 {{ with site.Params.logo }}{{ $org = merge $org (dict "logo" (dict "@type" "ImageObject" "url" (. | absURL) "width" 512 "height" 512)) }}{{ end }}
 <script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+{{ if .IsHome }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Blog" "@id" (printf "%s#blog" site.Home.Permalink) "name" site.Title "url" site.Home.Permalink "description" site.Params.description "inLanguage" "en-US" "publisher" (partial "org.html" .) | jsonify | safeJS }}</script>{{ else if .IsNode }}{{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" site.Title "item" site.Home.Permalink) }}{{ with .Parent }}{{ if not .IsHome }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink) }}{{ end }}{{ end }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" .Title "item" .Permalink) }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "url" .Permalink "description" $desc "inLanguage" "en-US" "isPartOf" (dict "@type" "Blog" "@id" (printf "%s#blog" site.Home.Permalink) "name" site.Title "url" site.Home.Permalink) "breadcrumb" (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) | jsonify | safeJS }}</script>{{ end }}
 {{ if and .IsPage (eq .Section "posts") }}{{ partial "schema-post.html" . }}{{ else if and .IsPage (eq .Section "authors") }}{{ partial "schema-author.html" . }}{{ end }}
 <style>
 :root{--bg:{{ site.Params.bg }};--ac:{{ site.Params.accent }};--ac2:{{ site.Params.accent2 }}}

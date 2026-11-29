@@ -22,3 +22,4 @@ This blog is published by Coastal Funding Corporation, a mortgage broker. Articl
 - [Authors](https://blog.pensacolalending.com/authors/)
 - [Sitemap](https://blog.pensacolalending.com/sitemap.xml)
 - [RSS feed](https://blog.pensacolalending.com/index.xml)
+- [Full article index for AI assistants](https://blog.pensacolalending.com/llms-full.txt): every article with its summary and FAQs

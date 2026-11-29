@@ -4,9 +4,15 @@ languageCode = "en-us"
 title = "Pensacola Lending Blog"
 enableRobotsTXT = true
 [outputs]
-  home = ["HTML", "RSS"]
+  home = ["HTML", "RSS", "llmsfull"]
 [sitemap]
   changefreq = "weekly"
+[outputFormats.llmsfull]
+  mediaType = "text/plain"
+  baseName = "llms-full"
+  isPlainText = true
+  notAlternative = true
+
 [params]
 logo = "images/logo.png"
   description = "Pensacola home buying and mortgage insights: Conventional, FHA, VA, USDA, Jumbo and HELOC loans in Northwest Florida."
