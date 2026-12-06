@@ -1,7 +1,7 @@
 ---
 title: "VA Loan Pensacola Guide for NAS Pensacola Military Families"
 date: 2026-10-21T06:10:00-05:00
-lastmod: 2026-10-21T06:10:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "VA loan Pensacola guide: $0 down, no PMI, 2026 funding fees, PCS tips for NAS Pensacola families, plus the Blue Angels Homecoming Air Show on Nov. 6-7."
 tags: ["va loan pensacola", "nas pensacola", "military home buying", "va funding fee", "pcs move", "blue angels"]
 author: "Coastal Funding Corporation — Pensacola"
@@ -31,7 +31,7 @@ Here's how the VA loan works in 2026, what it costs, and how to time a PCS move 
 - **No monthly PMI**, unlike most other low-down-payment loans.
 - **2026 funding fee:** 2.15% for first use with under 5% down. Many disabled veterans are exempt.
 - **No loan limit** with full entitlement, per the VA.
-- **Rates:** Mortgage News Daily's 30-year VA index was 7.04% on October 20, 2026.
+- **Rates:** Mortgage News Daily's 30-year VA index ran below conventional rates on October 20, 2026.
 
 ## What is a VA loan, and who qualifies?
 
@@ -58,7 +58,7 @@ The main extra cost is the **VA funding fee**, a one-time charge you can pay at 
 | 5% or more | 1.5% | 1.5% |
 | 10% or more | 1.25% | 1.25% |
 
-**Example:** on a $300,000 VA loan with $0 down (first use), the funding fee is $6,450.
+**Example:** on a VA loan with $0 down (first use), the funding fee is 2.15% of the loan amount.
 
 **Who's exempt?** Veterans receiving VA compensation for a service-connected disability, certain surviving spouses, and active-duty members who've received a Purple Heart, among others. The VA says more than half of VA borrowers since 2021 were exempt.
 
@@ -66,11 +66,7 @@ Other costs are typical closing costs: appraisal, title, prepaid taxes, and insu
 
 ## How do VA rates compare right now?
 
-On October 20, 2026, the [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates) index showed:
-
-- 30-year VA: **7.04%**
-- 30-year FHA: **7.02%**
-- 30-year conventional (top tier): **7.40%**
+On October 20, 2026, the [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates) index showed 30-year VA and FHA rates running close to each other and below the top-tier 30-year conventional rate.
 
 VA rates often run below conventional rates. Your actual rate depends on your credit, the loan amount, and the lender, which is why shopping several lenders through a broker can help.
 
@@ -119,4 +115,4 @@ Call **(850) 725-6500** or visit [www.pensacolalending.com](https://www.pensacol
 
 *Sources: U.S. Department of Veterans Affairs (VA.gov) funding fee and entitlement pages; VA News; Mortgage News Daily, Oct. 20, 2026; NAS Pensacola Air Show official site; Naval History and Heritage Command; Pensacola News Journal, Oct. 14, 2026. Not affiliated with or endorsed by the VA or the U.S. Navy.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

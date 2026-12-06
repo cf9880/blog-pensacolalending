@@ -1,6 +1,7 @@
 ---
 title: "Why Investors Choose Coastal Funding in Pensacola FL"
 date: 2026-11-15T07:15:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Why do investors choose Coastal Funding in Pensacola? Compare DSCR loans that qualify on rent, plus insurance and LLC options with a local broker."
 tags: ["pensacola investors", "DSCR", "rental property", "investment property", "Pensacola FL", "LLC"]
 keywords: ["why investors choose Coastal Funding Pensacola", "DSCR loan Pensacola", "Pensacola rental property financing", "investment property mortgage Pensacola FL", "buy a rental in Pensacola"]
@@ -69,7 +70,7 @@ A local mortgage broker can compare those paths instead of steering you to a sin
 - LLC documents if you will buy in an entity
 - Recent insurance quotes, if you already have them
 
-Freddie Mac's 30-year conventional average was **7.11%** on November 12, 2026, the lowest level in seven weeks. That survey is for owner-occupied, conforming purchase loans. Investor pricing is typically higher, so treat the weekly average as market context and compare actual estimates on the property.
+Freddie Mac's 30-year conventional average fell to its lowest level in seven weeks on November 12, 2026. That survey is for owner-occupied, conforming purchase loans. Investor pricing is typically higher, so treat the weekly average as market context and compare actual estimates on the property.
 
 If you are trying to close a rental before year-end, start the preapproval this week. Average purchase closings take about 37 days, according to a 2026 ICE study cited by Zillow, and holiday office closures can add friction.
 
@@ -107,4 +108,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · 534 S. Navy Blvd, Pensacola, FL 32507 · (850) 725-6500 · www.pensacolalending.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation · NMLS 103035 · 534 S. Navy Blvd, Pensacola, FL 32507 · (850) 725-6500 · www.pensacolalending.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

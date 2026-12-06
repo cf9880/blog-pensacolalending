@@ -1,6 +1,7 @@
 ---
 title: "Buying a Condo in Pensacola FL: Financing and 2027 Checklist"
 date: 2026-12-01T06:35:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Buying a condo in Pensacola FL? Learn condo loan options, warrantable rules, HO-6 insurance, Florida's SIRS deadline and what to check before you buy."
 tags: ["condo", "buying a condo", "pensacola fl", "condo financing", "escambia county", "pensacola beach"]
 keywords: ["buying a condo in pensacola fl", "condo loan pensacola", "warrantable condo florida", "florida sirs deadline 2026", "ho-6 insurance escambia county"]
@@ -90,7 +91,7 @@ Most land on Pensacola Beach is leased from Escambia County through the Santa Ro
 
 ## Is Now a Good Time to Buy a Pensacola Condo?
 
-It depends on your plans. With condo prices down from a year ago and more time on the market, buyers may have room to negotiate on price or ask for **seller credits** toward closing costs or a rate buydown. Freddie Mac's 30-year average was **7.21% on November 25, 2026**, so it pays to compare loan options. See our [Pensacola housing market update](/posts/pensacola-housing-market-november-2026/) for the latest numbers.
+It depends on your plans. With condo prices down from a year ago and more time on the market, buyers may have room to negotiate on price or ask for **seller credits** toward closing costs or a rate buydown. Freddie Mac's 30-year average stayed near recent highs in late November 2026, so it pays to compare loan options. See our [Pensacola housing market update](/posts/pensacola-housing-market-november-2026/) for the latest numbers.
 
 ### Pensacola condo checklist for 2027
 

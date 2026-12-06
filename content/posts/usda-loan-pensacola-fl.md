@@ -1,6 +1,7 @@
 ---
 title: "USDA Loan Pensacola FL: Zero-Down Home Buying Guide"
 date: 2026-11-19T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "USDA loan Pensacola FL guide: how zero-down USDA home loans work in Escambia and Santa Rosa counties, 2026 income limits, fees and how to check an address."
 tags: ["usda loan", "pensacola", "escambia county", "santa rosa county", "zero down", "first-time home buyer"]
 keywords: ["USDA loan Pensacola FL", "USDA loan Escambia County", "zero down home loan Pensacola", "USDA income limits Escambia County 2026", "USDA eligible areas Santa Rosa County"]
@@ -67,7 +68,7 @@ USDA announced on September 16, 2026 that for fiscal year 2027 (October 1, 2026 
 - **Upfront guarantee fee: 1.00%** of the loan amount, which can usually be financed into the loan.
 - **Annual fee: 0.35%**, paid in your monthly payment.
 
-Interest rates on USDA loans are set by lenders, not USDA. For context, Mortgage News Daily's index put the 30-year FHA rate at 7.04% and the conventional 30-year at 7.46% on November 18, 2026, while Freddie Mac's 30-year average was 7.11% on November 12, 2026. Your own rate depends on your credit, the property and market conditions.
+Interest rates on USDA loans are set by lenders, not USDA. For context, Mortgage News Daily's index showed government-backed rates running below conventional rates in mid-November 2026, while Freddie Mac's 30-year average eased to a seven-week low on November 12. Your own rate depends on your credit, the property and market conditions.
 
 ## USDA vs. FHA vs. VA: Which Fits Pensacola Buyers?
 

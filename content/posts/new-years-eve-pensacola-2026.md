@@ -1,6 +1,7 @@
 ---
 title: "New Year's Eve in Pensacola 2026: Events and Home Goals"
 date: 2026-11-27T15:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "New Year's Eve in Pensacola 2026: the Symphony at the Saenger, downtown parties, beach fireworks history, and 3 home-buying changes coming in 2027."
 tags: ["pensacola", "new years eve", "things to do in pensacola", "pensacola events", "2027 home buying", "homestead"]
 keywords: ["new years eve pensacola 2026", "pensacola new years eve events", "pensacola symphony new years eve", "pelican drop pensacola", "buying a home in pensacola 2027"]
@@ -67,7 +68,7 @@ FHFA set the 2027 one-unit conforming loan limit for Escambia and Santa Rosa Cou
 
 ### 3. A steady local market
 
-The Pensacola-area single-family median was $324,900 in October 2026, flat from a year earlier, with about 3.1 months of inventory, according to Momentum Realty. Freddie Mac's 30-year average was 7.21% on November 25, 2026.
+The Pensacola-area single-family median was $324,900 in October 2026, flat from a year earlier, with about 3.1 months of inventory, according to Momentum Realty. Freddie Mac's 30-year average stayed near recent highs in late November 2026.
 
 ## How Do You Start the New Year Ready to Buy?
 

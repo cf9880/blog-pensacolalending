@@ -1,6 +1,7 @@
 ---
 title: "Buying a Historic Home in Pensacola: North Hill & East Hill"
 date: 2026-11-10T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Buying a historic home in Pensacola? Learn North Hill, East Hill and Seville history, Architectural Review Board rules, insurance and loan options."
 tags: ["historic homes pensacola", "north hill", "east hill", "pensacola fl", "home buying"]
 keywords: ["historic homes pensacola", "north hill pensacola homes", "east hill pensacola homes", "pensacola architectural review board", "renovation loan pensacola"]
@@ -78,7 +79,7 @@ Insurance is often the biggest surprise with historic homes in Florida. Before y
 - **Renovation loans:** Programs such as FHA 203(k) and conventional renovation loans can combine the purchase price and repair costs into one mortgage, based on the home's after-repair value.
 - **HELOCs:** Already own a historic home? A home equity line of credit can help fund approved projects over time.
 
-Rates matter, too. Mortgage News Daily put the average 30-year fixed at 7.18% on November 9, 2026, and Freddie Mac's weekly survey showed 7.18% on November 5, down for a third straight week.
+Rates matter, too. Mortgage News Daily said rates hit their lowest levels in more than a month on November 9, 2026, and Freddie Mac's weekly survey showed the 30-year fixed down for a third straight week on November 5.
 
 ## What Are Homes Selling for in Pensacola?
 
@@ -125,4 +126,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker at 534 S. Navy Bl
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

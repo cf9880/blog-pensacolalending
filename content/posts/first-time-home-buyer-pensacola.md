@@ -1,7 +1,7 @@
 ---
 title: "First-Time Home Buyer Pensacola: Loans & Down Payment Help"
 date: 2026-10-21T06:30:00-05:00
-lastmod: 2026-10-21T07:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "First-time home buyer in Pensacola? Compare FHA, conventional, VA and USDA loans, local down payment help, 2026 limits and steps to get your first keys."
 tags: ["first-time home buyer pensacola", "down payment assistance escambia county", "fha loan pensacola", "usda loan", "historic pensacola"]
 author: "Coastal Funding Corporation — Pensacola"
@@ -121,4 +121,4 @@ Call **(850) 725-6500** or visit [www.pensacolalending.com](https://www.pensacol
 
 *Sources: FHFA and HUD 2026 loan limits; Escambia County Neighborhood & Human Services; Escambia County Housing Finance Authority (rev. 6/30/2026); Pensacola Association of REALTORS® September 2026 report; Realtor.com, October 2026; University of West Florida. Program terms and funding can change at any time.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

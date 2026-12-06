@@ -1,6 +1,7 @@
 ---
 title: "Pensacola Winter Home Buying Guide: Holiday Season 2026"
 date: 2026-10-26T20:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Thinking about a Pensacola winter home purchase? See December sales data, today's mortgage rates, what to negotiate, and how to close before year-end."
 tags: ["pensacola winter home buying", "pensacola housing market", "mortgage rates", "holiday home buying", "escambia county"]
 keywords: ["pensacola winter home buying", "buying a house in pensacola in december", "pensacola mortgage rates", "close before year end pensacola"]
@@ -14,16 +15,16 @@ faq:
   - q: "What were Pensacola home prices last December?"
     a: "The Pensacola Association of REALTORS December 2025 snapshot showed a $319,900 median sale price, up from $315,000 in December 2024. PAR's September 2026 median was also $319,900."
   - q: "What are mortgage rates in Pensacola right now?"
-    a: "On October 26, 2026, Mortgage News Daily put the average 30-year fixed rate at 7.33% and the FHA rate at 6.96%. Freddie Mac's survey for October 22 showed 7.32%. Your own rate depends on credit, down payment, loan type, and property."
+    a: "In late October 2026, Mortgage News Daily's 30-year fixed index was near a one-month low, with FHA a bit lower, and Freddie Mac's survey eased slightly; both stayed well above a year earlier. Your own rate depends on credit, down payment, loan type, and property."
   - q: "Can I close on a Pensacola home before December 31?"
     a: "Often yes, if you go under contract by about late November. Many financed purchases take 30 to 45 days. Get preapproved early, order the appraisal and insurance quotes right away, and plan around holiday office closures."
   - q: "Is there down payment assistance in Escambia County?"
     a: "Escambia County and the Escambia County Housing Finance Authority run public programs through their own approved lenders. Coastal Funding is not an approved lender for those programs, but it offers down payment assistance options through several lender partners. Eligibility is never guaranteed."
   - q: "Can military buyers at NAS Pensacola use a VA loan in winter?"
-    a: "Yes. Eligible veterans and service members can use VA financing year-round, often with no down payment. Winter PCS moves can line up well with motivated sellers. Today's average VA rate was 6.98% per Mortgage News Daily."
+    a: "Yes. Eligible veterans and service members can use VA financing year-round, often with no down payment. Winter PCS moves can line up well with motivated sellers. VA rates have been running a bit below conventional rates, per Mortgage News Daily."
 ---
 
-**Pensacola winter home buying can pay off for buyers who keep shopping while others pause.** Pensacola-area closed sales rose 12% to 826 in December 2025, and the median price was $319,900. With rates near 7.3% today, motivated holiday sellers may give you room to ask for credits, repairs, or a better price.
+**Pensacola winter home buying can pay off for buyers who keep shopping while others pause.** Pensacola-area closed sales rose 12% to 826 in December 2025, and the median price was $319,900. With rates near recent highs today, motivated holiday sellers may give you room to ask for credits, repairs, or a better price.
 
 Here's what the numbers say, what to ask for, and how to time a closing around Winterfest and the Christmas parade.
 
@@ -31,7 +32,7 @@ Here's what the numbers say, what to ask for, and how to time a closing around W
 
 - **December stays busy:** 826 closed sales in December 2025 vs. 737 in December 2024, per the Pensacola Association of REALTORS (PAR).
 - **Prices held steady:** the December 2025 median was $319,900, up from $315,000.
-- **Rates today:** 7.33% average 30-year fixed (Mortgage News Daily, October 26, 2026).
+- **Rates today:** near a one-month low, but well above last year (Mortgage News Daily, October 26, 2026).
 - **Leverage:** higher-priced homes sat 120+ days last December, which often means more room to negotiate.
 - **Timing:** go under contract by late November if you want keys before New Year's.
 
@@ -61,14 +62,12 @@ More recent numbers point the same way. PAR's September 2026 median was $319,900
 
 ## How Do Today's Mortgage Rates Affect a Winter Purchase?
 
-As of October 26, 2026, [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd) reported these averages:
+As of October 26, 2026, [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd) reported these trends:
 
-- 30-year fixed: **7.33%** (down 0.10 point from last week)
-- 15-year fixed: **6.99%**
-- FHA 30-year: **6.96%**
-- VA 30-year: **6.98%**
+- 30-year fixed: down slightly from last week, near a one-month low
+- 15-year fixed, FHA and VA: running a bit below the 30-year
 
-Freddie Mac's [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) for October 22 showed a 7.32% average 30-year rate, down from 7.40% the week before. A year earlier it was 6.19%.
+Freddie Mac's [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) for October 22 showed the 30-year average easing from the week before but well above a year earlier.
 
 Higher rates mean the payment matters more than the price tag. Ask the seller for credits toward a rate buydown. Compare FHA and VA pricing against conventional loans. Lock your rate once you're under contract so the holidays don't bring surprises.
 
@@ -125,7 +124,7 @@ PAR's December 2025 snapshot showed a $319,900 median, up from $315,000 in Decem
 
 ### What are mortgage rates in Pensacola right now?
 
-Mortgage News Daily put the 30-year fixed average at 7.33% on October 26, 2026. Freddie Mac showed 7.32% for October 22. Your rate depends on your credit, down payment, and loan type.
+In late October 2026, Mortgage News Daily's 30-year index was near a one-month low, and Freddie Mac's survey eased slightly. Your rate depends on your credit, down payment, and loan type.
 
 ### Can I close on a Pensacola home before December 31?
 
@@ -151,4 +150,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker at 534 S. Navy Bl
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

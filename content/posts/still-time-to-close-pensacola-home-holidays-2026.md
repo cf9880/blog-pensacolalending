@@ -1,6 +1,7 @@
 ---
 title: "Still Time to Close on a Pensacola Home This Holiday Season"
 date: 2026-11-15T07:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Still time to close on a Pensacola home this holiday season? Average closings take about 37 days, so a year-end move-in is realistic if you start now."
 tags: ["pensacola home buying", "closing timeline", "holidays", "year-end", "Pensacola FL", "first-time home buyer"]
 keywords: ["still time to close on a Pensacola home", "buy a house in Pensacola before year-end", "Pensacola mortgage closing timeline", "move in before the holidays Pensacola", "best mortgage company for Pensacola home buyers"]
@@ -59,7 +60,7 @@ Some buyers pause between Thanksgiving and New Year's, which can mean fewer comp
 
 Nationally, the market has a little more inventory than a year ago. The National Association of REALTORS® reported a **5.1-month supply** of existing homes in October 2026, up from 4.4 months in October 2025, with a median price of **$416,700**. Local prices and days on market still vary by neighborhood, so use current Pensacola listings and your agent's advice, not only the national snapshot.
 
-Freddie Mac's 30-year average was **7.11%** on November 12, 2026, the lowest level in seven weeks. That is a national conventional average, not a quote.
+Freddie Mac's 30-year average fell to its lowest level in seven weeks on November 12, 2026. That is a national conventional average, not a quote.
 
 ## What Should a Pensacola Buyer Do This Week?
 

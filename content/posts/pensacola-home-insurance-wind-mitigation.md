@@ -1,6 +1,7 @@
 ---
 title: "Pensacola Home Insurance: Wind Mitigation Savings Guide"
 date: 2026-11-05T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Lower Pensacola home insurance with a wind mitigation inspection. Learn what the 2026 form checks, My Safe Florida Home grants and how it affects loans."
 tags: ["homeowners insurance pensacola", "wind mitigation", "my safe florida home", "pensacola homeowners", "escambia county"]
 keywords: ["pensacola home insurance", "wind mitigation inspection pensacola", "my safe florida home grant", "lower homeowners insurance florida", "wind mitigation discount florida"]
@@ -73,7 +74,7 @@ Your lender includes homeowners insurance (and flood insurance, if required) in 
 - **Raise your debt-to-income ratio,** which can lower how much home you qualify for
 - **Cause an escrow shortage** at renewal if premiums jump mid-year
 
-Here's an illustrative example. If a wind mitigation report cuts a $4,200 annual premium to $3,400, your escrow payment drops by about $67 per month. On a loan, that can make a real difference in what you qualify for. These numbers are examples only, not a quote or a promised discount.
+Here's an illustrative example. If a wind mitigation report lowers your annual premium, your monthly escrow payment drops by about one-twelfth of the yearly savings. On a loan, that can make a real difference in what you qualify for. Discounts vary, so ask your insurance agent what your report could save.
 
 ## Should Buyers Get a Wind Mitigation Report Before Closing?
 

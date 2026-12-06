@@ -1,6 +1,7 @@
 ---
 title: "Living in Pensacola FL: Fall Events Guide for Home Buyers"
 date: 2026-10-27T07:15:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Thinking about living in Pensacola? See fall 2026 events like Foo Foo Fest and the Blue Angels Homecoming, plus home prices, rates, and tips for buyers."
 tags: ["living in pensacola", "pensacola events", "pensacola home buying", "fall 2026", "blue angels"]
 keywords: ["living in pensacola fl", "pensacola fall events 2026", "moving to pensacola", "best mortgage company for pensacola home buyers", "blue angels homecoming air show 2026"]
@@ -18,7 +19,7 @@ faq:
   - q: "What is the median home price in Pensacola right now?"
     a: "Momentum Realty's Market Pulse put the Pensacola MLS single-family median at about $326,400 for September 2026, down about 1.1% from a year earlier."
   - q: "What are mortgage rates in Pensacola today?"
-    a: "Mortgage News Daily reported a 7.33% average 30-year fixed rate on October 26, 2026. Your rate depends on credit, down payment, loan type, and property."
+    a: "Mortgage News Daily's 30-year fixed index was near a one-month low on October 26, 2026, but well above a year earlier. Your rate depends on credit, down payment, loan type, and property."
   - q: "Can I close on a Pensacola home before Christmas?"
     a: "Usually, if you're under contract by late November. Most financed purchases take 30 to 45 days to close."
 ---
@@ -33,7 +34,7 @@ If you're thinking about moving here, or moving up within Escambia County, use t
 - **Blue Angels Homecoming Air Show:** November 6–7 at NAS Pensacola. It's free, and adults need a REAL ID–compliant ID to enter the base.
 - **Halloween weekend:** a Halloween Palafox Market on Saturday, October 31, plus haunted and theater events downtown.
 - **Market snapshot:** Pensacola MLS single-family median of about $326,400 in September, about 40 days on market and 3.2 months of supply.
-- **Rates:** 30-year fixed averaged 7.33% on October 26 (Mortgage News Daily).
+- **Rates:** the 30-year fixed was near a one-month low on October 26 (Mortgage News Daily).
 
 ## What's Happening in Pensacola This Fall?
 
@@ -74,7 +75,7 @@ Prices are close to flat, and homes are taking a little longer to sell. That giv
 
 ## How Do Today's Rates Affect Your Budget?
 
-Mortgage News Daily reported a **7.33%** average 30-year fixed rate on October 26, 2026, with FHA at **6.96%** and VA at **6.98%**. Freddie Mac's weekly survey showed **7.32%** on October 22. The Federal Reserve meets October 27–28, so rates could move this week.
+Mortgage News Daily's 30-year fixed index was near a one-month low on October 26, 2026, with FHA and VA a bit lower, and Freddie Mac's weekly survey eased slightly on October 22. The Federal Reserve meets October 27–28, so rates could move this week.
 
 A seller credit toward a rate buydown can lower your payment more than a small price cut. Ask us to compare both. If this is your first home, see our [first-time home buyer Pensacola guide](/posts/first-time-home-buyer-pensacola/) for loan options and down payment help.
 
@@ -107,7 +108,7 @@ Momentum Realty's Market Pulse put the Pensacola MLS single-family median at abo
 
 ### What are mortgage rates in Pensacola today?
 
-Mortgage News Daily reported a 7.33% average 30-year fixed rate on October 26, 2026. Your rate depends on credit, down payment, loan type, and property.
+Mortgage News Daily's 30-year fixed index was near a one-month low on October 26, 2026, but well above a year earlier. Your rate depends on credit, down payment, loan type, and property.
 
 ### Can I close on a Pensacola home before Christmas?
 
@@ -125,4 +126,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker at 534 S. Navy Bl
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

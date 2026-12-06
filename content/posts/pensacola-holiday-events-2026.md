@@ -1,6 +1,7 @@
 ---
 title: "Pensacola Holiday Events 2026: A Guide for Home Buyers"
 date: 2026-11-12T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Pensacola holiday events 2026: Winterfest, the Elf Parade, the Christmas Parade and more, plus tips for touring homes and buying in Pensacola this season."
 tags: ["pensacola", "holiday events", "things to do in pensacola", "winterfest", "pensacola home buyers", "living in pensacola"]
 keywords: ["pensacola holiday events 2026", "pensacola christmas parade 2026", "pensacola winterfest 2026", "things to do in pensacola in december", "buying a home in pensacola"]
@@ -72,7 +73,7 @@ It can be. Many buyers pause between Thanksgiving and New Year's, so serious buy
 
 A few things to keep in mind:
 
-- **Rates moved up this week.** Mortgage News Daily's 30-year fixed index was 7.30% on November 10, 2026, after a hotter-than-expected inflation report. Freddie Mac's weekly average was 7.18% on November 5. These are market averages, not offers.
+- **Rates moved up this week.** Mortgage News Daily's 30-year fixed index rose on November 10, 2026, after a hotter-than-expected inflation report, following three weekly declines in Freddie Mac's survey. These are market trends, not offers.
 - **Year-end closings take planning.** Lenders, title companies, and county offices often have holiday closures, so build in extra time.
 - **Insurance matters here.** Get homeowners and flood insurance quotes early. Our [Pensacola home insurance and wind mitigation guide](/posts/pensacola-home-insurance-wind-mitigation/) explains how to lower premiums.
 
@@ -130,4 +131,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker at 534 S. Navy Bl
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

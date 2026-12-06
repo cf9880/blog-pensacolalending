@@ -1,6 +1,7 @@
 ---
 title: "Pensacola History: America's First Settlement for Buyers"
 date: 2026-11-17T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Pensacola history for home buyers: the 1559 Luna settlement, the City of Five Flags, where to see it this holiday season, and what it means for buyers."
 tags: ["Pensacola history", "America's first settlement", "City of Five Flags", "Pensacola FL", "home buying", "things to do in Pensacola"]
 keywords: ["Pensacola history", "America's first settlement Pensacola", "Tristán de Luna settlement", "City of Five Flags", "moving to Pensacola FL"]
@@ -84,7 +85,7 @@ Luna's colony was undone by a storm one month after arriving. Today, buyers prot
 
 ### Rates are part of the plan
 
-Freddie Mac's 30-year fixed average was **7.11%** on November 12, 2026, down for the fourth week in a row. Mortgage News Daily's daily index was **7.51%** for a top-tier 30-year scenario on November 16, 2026. These are national averages, not quotes. Your rate depends on credit, down payment, loan type and the property.
+Freddie Mac's 30-year fixed average fell for the fourth week in a row on November 12, 2026, while Mortgage News Daily's daily index climbed to a one-month high on November 16. These are national trends, not quotes. Your rate depends on credit, down payment, loan type and the property.
 
 ## What Loan Options Fit Pensacola Buyers?
 

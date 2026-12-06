@@ -1,7 +1,7 @@
 ---
 title: "Buying a Home in Pensacola After Hurricane Isaias: Guide"
 date: 2026-10-21T06:20:00-05:00
-lastmod: 2026-10-21T06:20:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Buying a home in Pensacola after Hurricane Isaias? What to know about insurance, inspections, appraisals, flood coverage and closing delays this fall."
 tags: ["buying a home in pensacola", "hurricane isaias", "homeowners insurance pensacola", "flood insurance", "home inspection", "wind mitigation"]
 author: "Coastal Funding Corporation — Pensacola"
@@ -114,4 +114,4 @@ Call **(850) 725-6500** or visit [www.pensacolalending.com](https://www.pensacol
 
 *Sources: WUWF Hurricane Isaias recovery updates (Oct. 7–19, 2026); Florida Division of Emergency Management; Citizens Property Insurance 2026 rate changes by county; My Safe Florida Home program FAQ; FEMA FloodSmart; HUD 2026 FHA limits. This article is general information, not legal or insurance advice.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

@@ -1,8 +1,8 @@
 ---
 title: "Pensacola Housing Market Fall 2026: Prices, Rates & Trends"
 date: 2026-10-21T06:00:00-05:00
-lastmod: 2026-10-21T06:00:00-05:00
-description: "Pensacola housing market update for fall 2026: September sales and prices, mortgage rates near 7.4%, post-Isaias trends, and what buyers should do next."
+lastmod: 2026-12-06T13:00:00-06:00
+description: "Pensacola housing market update for fall 2026: September sales and prices, mortgage rates near recent highs, post-Isaias trends, and what buyers should do next."
 tags: ["pensacola housing market", "pensacola real estate", "mortgage rates", "escambia county", "home prices 2026"]
 author: "Coastal Funding Corporation — Pensacola"
 image: "/images/pensacola-housing-market-fall-2026.jpg"
@@ -13,7 +13,7 @@ faq:
   - q: "Is the Pensacola housing market a buyer's or seller's market in fall 2026?"
     a: "It is close to balanced. Single-family inventory is lower than a year ago, but pending sales fell in September and many listings have cut prices, so buyers have more room to negotiate than in recent years."
   - q: "What are mortgage rates in Pensacola this week?"
-    a: "Rates are set nationally and vary by borrower. Freddie Mac's 30-year average was 7.40% on October 15, 2026, and Mortgage News Daily's index was 7.40% on October 20, 2026. Your actual rate depends on your credit, down payment, and loan type."
+    a: "Rates are set nationally and vary by borrower. In mid-October 2026, Freddie Mac's weekly average and Mortgage News Daily's daily index both held near recent highs. Your actual rate depends on your credit, down payment, and loan type."
   - q: "Did Hurricane Isaias affect Pensacola home sales?"
     a: "Isaias made landfall near Destin on October 9, 2026, after the September figures were recorded. Expect some October closings to slip while inspections, insurance, and repairs catch up."
   - q: "How much house can I buy in Pensacola?"
@@ -21,7 +21,7 @@ faq:
 draft: false
 ---
 
-**The Pensacola housing market in fall 2026 is close to balanced.** The Pensacola Association of REALTORS® (PAR) reported a **$319,900 median sale price** for September 2026, slightly below a year earlier, while sales rose and pending contracts dipped. With 30-year mortgage rates near **7.4%**, buyers have more negotiating room than they've had in years, but payments are higher.
+**The Pensacola housing market in fall 2026 is close to balanced.** The Pensacola Association of REALTORS® (PAR) reported a **$319,900 median sale price** for September 2026, slightly below a year earlier, while sales rose and pending contracts dipped. With 30-year mortgage rates near recent highs, buyers have more negotiating room than they've had in years, but payments are higher.
 
 Below we break down the newest numbers, what Hurricane Isaias means for the market, and how to plan your move. We'll also share a few fun facts about the city we call home.
 
@@ -30,7 +30,7 @@ Below we break down the newest numbers, what Hurricane Isaias means for the mark
 - **Median price:** $319,900 in September 2026 vs. $324,900 in September 2025 (PAR).
 - **Sales up, pending down:** 843 closed sales (+5.7% year over year) but 235 pending sales (-8.9%).
 - **Fewer homes for sale:** 3,114 single-family homes in inventory vs. 3,599 a year earlier.
-- **Rates:** Freddie Mac's 30-year average was 7.40% on October 15, 2026.
+- **Rates:** Freddie Mac's 30-year average held near recent highs in mid-October 2026.
 - **Storm effect:** Hurricane Isaias hit on October 9, so October data may show delays.
 
 ## What is happening in the Pensacola housing market right now?
@@ -57,9 +57,9 @@ A few other data points help round out the picture:
 
 Rates rose sharply in September and early October, then eased a bit in the last week:
 
-- **Freddie Mac PMMS:** the 30-year fixed averaged **7.40%** as of October 15, 2026, unchanged from the week before. A year earlier it was 6.27%. The 15-year averaged 6.71%. ([Freddie Mac](https://www.freddiemac.com/pmms))
-- **Mortgage News Daily:** the top-tier 30-year fixed index was **7.40%** on October 20, 2026, down from 7.43% the day before. The same index showed 30-year FHA at 7.02% and 30-year VA at 7.04%. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates))
-- **Forecasts:** Fannie Mae's October 2026 forecast puts the 30-year near 7.4% in the fourth quarter and about 7.5% in 2027. The Mortgage Bankers Association expects about 7.3% for the fourth quarter.
+- **Freddie Mac PMMS:** the 30-year fixed average was unchanged from the week before as of October 15, 2026, and well above a year earlier. The 15-year average stayed below it. ([Freddie Mac](https://www.freddiemac.com/pmms))
+- **Mortgage News Daily:** the top-tier 30-year fixed index edged down on October 20, 2026, with FHA and VA running slightly lower. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates))
+- **Forecasts:** Fannie Mae's October 2026 forecast and the Mortgage Bankers Association both expect 30-year rates to stay near current levels through the fourth quarter, with Fannie Mae seeing little relief in 2027.
 
 **Mortgage rate (definition):** the yearly interest you pay on the loan balance. The **APR** adds certain loan costs, so it's a better way to compare offers.
 
@@ -111,7 +111,7 @@ PAR reported a $319,900 median sale price for September 2026, down from $324,900
 It's close to balanced. Inventory is lower than last year, but pending sales fell and many listings have cut prices, so buyers have room to negotiate.
 
 **What are mortgage rates in Pensacola this week?**
-Freddie Mac's 30-year average was 7.40% on October 15, 2026. Your rate depends on your credit, down payment, and loan type.
+Freddie Mac's 30-year average held near recent highs in mid-October 2026. Your rate depends on your credit, down payment, and loan type.
 
 **Did Hurricane Isaias affect home sales?**
 The storm hit October 9, after September's data was recorded. Expect some October closings to be delayed while inspections and insurance catch up.
@@ -127,4 +127,4 @@ Call **(850) 725-6500** or visit [www.pensacolalending.com](https://www.pensacol
 
 *Sources: Pensacola Association of REALTORS® September 2026 report (via Emerald Coast Dispatch); Realtor.com, October 2026; Momentum Realty Market Pulse, September 2026; Freddie Mac PMMS, Oct. 15, 2026; Mortgage News Daily, Oct. 20, 2026; Fannie Mae and MBA October 2026 forecasts; FHFA and HUD 2026 loan limits; WUWF. Figures can change and are not a guarantee of future rates or values.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

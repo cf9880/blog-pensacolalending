@@ -1,7 +1,8 @@
 ---
 title: "Should You Refinance in Pensacola, FL This December?"
 date: 2026-12-03T06:30:00-06:00
-description: "Thinking about a refinance in Pensacola, FL? With 30-year rates above 7%, here's when a refi still makes sense, from dropping FHA insurance to VA IRRRLs."
+lastmod: 2026-12-06T13:00:00-06:00
+description: "Thinking about a refinance in Pensacola, FL? With 30-year rates near recent highs, here's when a refi still makes sense, from dropping FHA insurance to VA IRRRLs."
 tags: ["refinance", "pensacola", "escambia county", "va irrrl", "fha streamline", "cash-out refinance"]
 keywords: ["refinance pensacola fl", "pensacola refinance", "cash-out refinance pensacola", "va irrrl pensacola", "refinance fha to conventional florida"]
 author: "Coastal Funding Corporation — Pensacola"
@@ -10,9 +11,9 @@ image_alt: "Illustration of a Pensacola-style home with a palm tree and holiday 
 draft: false
 faq:
   - q: "Is it worth refinancing in Pensacola in December 2026?"
-    a: "It can be if you have a reason beyond rate, such as dropping FHA mortgage insurance, leaving an ARM, or consolidating higher-interest debt. With 30-year averages above 7%, a rate-only refi rarely helps if your current rate is lower."
+    a: "It can be if you have a reason beyond rate, such as dropping FHA mortgage insurance, leaving an ARM, or consolidating higher-interest debt. With 30-year averages near recent highs, a rate-only refi rarely helps if your current rate is lower."
   - q: "What are current refinance rates in Pensacola?"
-    a: "Rates change daily and vary by borrower. As market averages, Freddie Mac reported 7.21% for a 30-year fixed on November 25, 2026, and Mortgage News Daily reported 7.45% on December 2, 2026."
+    a: "Rates change daily and vary by borrower. As market context, Freddie Mac's 30-year average stayed near recent highs in late November 2026, and Mortgage News Daily's index rose in early December."
   - q: "Can I refinance my FHA loan to remove mortgage insurance?"
     a: "Often yes. If you have about 20% equity and qualify for a conventional loan, refinancing can remove FHA mortgage insurance premiums."
   - q: "What is a VA IRRRL?"
@@ -23,14 +24,14 @@ faq:
     a: "Divide total closing costs by your monthly savings to find your break-even in months. If you'll keep the home longer than that, the refinance is more likely to pay off."
 ---
 
-**A refinance in Pensacola, FL can still make sense in December 2026, but usually not just to chase a lower rate. Freddie Mac's 30-year average was 7.21% on November 25, higher than a year earlier. Refinancing tends to pay off now when it removes mortgage insurance, fixes an adjustable rate, or replaces costlier debt.**
+**A refinance in Pensacola, FL can still make sense in December 2026, but usually not just to chase a lower rate. Freddie Mac's 30-year average in late November was higher than a year earlier. Refinancing tends to pay off now when it removes mortgage insurance, fixes an adjustable rate, or replaces costlier debt.**
 
 If you bought or refinanced your Pensacola home in the last few years, you may be wondering whether a refinance is worth a look before the new year. The honest answer depends on your current loan, your goals and the math. Here's how to think it through.
 
 ## Key Takeaways
 
-- **Rates are higher than a year ago.** Freddie Mac's 30-year fixed average was **7.21%** on November 25, 2026, versus **6.23%** a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)).
-- **Daily rates are moving.** Mortgage News Daily's 30-year fixed index was **7.45%** on December 2, 2026, with 30-year FHA at **7.05%** and VA at **7.07%**.
+- **Rates are higher than a year ago.** Freddie Mac's 30-year fixed average on November 25, 2026 was well above its level a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)).
+- **Daily rates are moving.** Mortgage News Daily's 30-year fixed index rose on December 2, 2026, with FHA and VA running a bit lower.
 - **A rate-only refinance rarely helps** if your current rate is already below today's averages.
 - **Good reasons to refinance now** include dropping FHA mortgage insurance, leaving an adjustable rate, removing a co-borrower, or consolidating high-interest debt.
 - **Always run a break-even** on closing costs before you decide.
@@ -76,7 +77,7 @@ Your **break-even point** is how long it takes for monthly savings to cover clos
 
 **Break-even (months) = total refinance costs / monthly savings**
 
-For example, if a refinance costs $6,000 and lowers your payment by $200 a month, it takes 30 months to break even. If you plan to sell or move before then, the refinance may cost more than it saves. This example is for illustration only, not an estimate of your costs.
+Divide your total closing costs by your monthly savings to get the number of months it takes to break even. If you plan to sell or move before then, the refinance may cost more than it saves.
 
 Also compare:
 
@@ -104,11 +105,11 @@ Possibly, but late December is busy for appraisers, title companies and underwri
 
 ### Is it worth refinancing in Pensacola in December 2026?
 
-It can be if you have a reason beyond rate, such as dropping FHA mortgage insurance, leaving an ARM, or consolidating higher-interest debt. With 30-year averages above 7%, a rate-only refi rarely helps if your current rate is lower.
+It can be if you have a reason beyond rate, such as dropping FHA mortgage insurance, leaving an ARM, or consolidating higher-interest debt. With 30-year averages near recent highs, a rate-only refi rarely helps if your current rate is lower.
 
 ### What are current refinance rates in Pensacola?
 
-Rates change daily and vary by borrower. As market averages, Freddie Mac reported 7.21% for a 30-year fixed on November 25, 2026, and Mortgage News Daily reported 7.45% on December 2, 2026.
+Rates change daily and vary by borrower. As market context, Freddie Mac's 30-year average stayed near recent highs in late November 2026, and Mortgage News Daily's index rose in early December.
 
 ### Can I refinance my FHA loan to remove mortgage insurance?
 

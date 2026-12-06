@@ -1,6 +1,7 @@
 ---
 title: "Pensacola Housing Market Report: November 2026 Update"
 date: 2026-11-24T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Pensacola housing market November 2026: October single-family median of $324,900, 42 days on market, 3.1 months of supply, and what it means for buyers."
 tags: ["pensacola housing market", "pensacola home prices", "escambia county", "santa rosa county", "market update", "Northwest Florida"]
 keywords: ["pensacola housing market november 2026", "pensacola home prices 2026", "escambia county median home price", "santa rosa county home prices", "is pensacola a buyers market"]
@@ -32,7 +33,7 @@ If you're thinking about buying or selling in Pensacola this winter, the latest 
 - **Balanced supply:** About 3.1 months of inventory, with 2,341 active listings as of Nov. 23.
 - **Price cuts are common:** About 48% of active listings had reduced their price.
 - **New homes matter:** New construction made up about 25% of single-family closings.
-- **Rates are above 7%:** Freddie Mac's 30-year average was 7.28% on Nov. 19, 2026.
+- **Rates are elevated:** Freddie Mac's 30-year average rose for a second week on Nov. 19, 2026.
 
 ## What Are Pensacola Home Prices in November 2026?
 
@@ -69,16 +70,15 @@ For more seasonal context, compare this report with our [Pensacola housing marke
 
 Lenders price loans off national markets, so Pensacola rates follow national trends.
 
-| Measure | Latest reading |
+| Measure | Latest trend |
 |---|---|
-| Freddie Mac 30-year fixed (Nov. 19, 2026) | 7.28% |
-| Freddie Mac 15-year fixed (Nov. 19, 2026) | 6.66% |
-| Mortgage News Daily 30-year FHA (Nov. 23, 2026) | 6.96% |
-| Mortgage News Daily 30-year VA (Nov. 23, 2026) | 6.97% |
+| Freddie Mac 30-year fixed (Nov. 19, 2026) | Up for a second straight week |
+| Freddie Mac 15-year fixed (Nov. 19, 2026) | Below the 30-year average |
+| Mortgage News Daily 30-year FHA and VA (Nov. 23, 2026) | A bit below conventional rates |
 
-*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms) and [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates). Market averages, not offers.*
+*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms) and [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates). Market trends, not offers.*
 
-Momentum estimated that principal and interest on the October median home, with 20% down at about 7.11%, was about $1,748 a month, nearly identical to a year ago. Flat prices helped offset higher rates.
+Momentum estimated that principal and interest on the October median home with 20% down was nearly identical to a year ago. Flat prices helped offset higher rates.
 
 ## What Should Pensacola Buyers Do This Winter?
 

@@ -1,7 +1,7 @@
 ---
 title: "Best Mortgage Lender in Pensacola? How to Choose in 2026"
 date: 2026-10-22T15:30:00-05:00
-lastmod: 2026-10-22T15:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Searching for the best mortgage lender in Pensacola, FL? Use our checklist, local market stats, loan options and refinance tips from Coastal Funding."
 tags: ["best mortgage lender pensacola", "mortgage company pensacola fl", "mortgage broker pensacola", "refinance pensacola fl", "home loans cantonment pace milton", "mortgage lender near me", "perdido key"]
 author: "Coastal Funding Corporation — Pensacola"
@@ -17,7 +17,7 @@ faq:
   - q: "What is the FHA loan limit in Escambia County for 2026?"
     a: "The 2026 FHA limit for a one-unit home in Escambia County is $541,287 (HUD). The conforming limit for conventional loans is $832,750."
   - q: "Should I refinance my Pensacola home now?"
-    a: "With Freddie Mac's 30-year average at 7.32% on Oct. 22, 2026, many homeowners won't save by refinancing just for rate. A refinance can still help to drop FHA mortgage insurance, take cash out, or move from an adjustable to a fixed rate."
+    a: "With Freddie Mac's 30-year average well above year-earlier levels in late October 2026, many homeowners won't save by refinancing just for rate. A refinance can still help to drop FHA mortgage insurance, take cash out, or move from an adjustable to a fixed rate."
   - q: "Do you lend in Cantonment, Pace, Milton, and Perdido Key?"
     a: "Yes. Coastal Funding helps buyers and homeowners across Escambia and Santa Rosa counties, including Cantonment, Pace, Milton, Gulf Breeze, Navarre, and Perdido Key, and throughout Florida."
   - q: "How long does it take to close a mortgage in Pensacola?"
@@ -33,7 +33,7 @@ Whether you're buying your first home in Cantonment, moving up in Pace, or a cur
 
 - **Compare 3+ Loan Estimates** on the same day; look at APR and fees, not just the rate.
 - **Local market:** Pensacola-area median sale price was **$319,900** in September 2026, with **843** closed sales, up 5.7% year over year (Pensacola Association of REALTORS®).
-- **Rates:** Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026.
+- **Rates:** Freddie Mac's 30-year average eased slightly in late October 2026 but stayed well above a year earlier.
 - **2026 limits (Escambia County):** $541,287 FHA, $832,750 conforming.
 - **Coastal Funding is based in Pensacola** at 534 S. Navy Blvd. and compares loans from multiple lenders.
 
@@ -97,7 +97,7 @@ For more, read our [Pensacola Housing Market Fall 2026 update](/posts/pensacola-
 
 ## Refinancing in Pensacola: what current homeowners should know
 
-Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026, up from 6.19% a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). That means a rate-only refinance won't help many Pensacola homeowners right now. A refinance can still make sense if you want to:
+Freddie Mac's 30-year average in late October 2026 was well above where it stood a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). That means a rate-only refinance won't help many Pensacola homeowners right now. A refinance can still make sense if you want to:
 
 - **Drop FHA mortgage insurance** by moving to a conventional loan once you have enough equity.
 - **Take cash out** for storm repairs, a new roof, or to pay off high-interest debt.
@@ -120,4 +120,4 @@ Call **(850) 725-6500** or visit [www.pensacolalending.com](https://www.pensacol
 
 *Sources: Freddie Mac PMMS, Oct. 22, 2026; Pensacola Association of REALTORS® September 2026 report (via Emerald Coast Dispatch); FHFA and HUD 2026 loan limits; Consumer Financial Protection Bureau; University of West Florida. Figures can change; timelines are typical estimates, not guarantees.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*
