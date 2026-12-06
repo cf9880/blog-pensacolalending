@@ -57,7 +57,7 @@ This is an illustration, not an approval. Your appraisal, credit score, and debt
 
 ## What Are HELOC Rates Right Now?
 
-[Bankrate's national average HELOC rate](https://fred.stlouisfed.org/series/BRMHELOC01) rose for several straight weeks through late October 2026. That average assumes a $30,000 line, a 700 credit score, and 80% CLTV. Your rate could be higher or lower.
+[Bankrate's national average HELOC rate](https://fred.stlouisfed.org/series/BRMHELOC01) was running close to 30-year fixed mortgage averages in late October 2026. That average assumes a $30,000 line, a 700 credit score, and 80% CLTV. Your rate could be higher or lower.
 
 Most HELOCs are priced at the prime rate plus or minus a margin. Prime moves with the federal funds rate, which the Federal Reserve held steady on October 28. Two Fed officials voted for an increase, so a variable rate could rise. Some lenders offer an option to fix part of your balance.
 
