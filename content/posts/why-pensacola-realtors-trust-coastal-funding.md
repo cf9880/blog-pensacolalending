@@ -60,7 +60,7 @@ It is still not a commitment to lend. Underwriting, the appraisal, and title wor
 
 Coastal Funding is a **mortgage broker**. We compare programs from multiple wholesale lenders rather than offering only one bank's products. That is useful when one buyer is a first-time FHA applicant, the next is a veteran, and a third is an investor looking at a duplex.
 
-The company was founded in 2004 in Myrtle Beach and is now headquartered in Pensacola. Jay Spurlin, Mortgage Loan Originator, NMLS 183681, has been in the business since 2000. For a broader look at how buyers compare lenders, see our guide to choosing a [mortgage lender in Pensacola](/posts/best-mortgage-lender-pensacola/).
+The company was founded in 2004 in Myrtle Beach and is now headquartered in Pensacola. Jay Spurlin, Mortgage Loan Originator, NMLS 183681, has 27 years of experience in the mortgage business. For a broader look at how buyers compare lenders, see our guide to choosing a [mortgage lender in Pensacola](/posts/best-mortgage-lender-pensacola/).
 
 ## How Can a Realtor Start a Referral?
 
